@@ -1,0 +1,19 @@
+# Configurações privadas
+/config.php
+/conexao.php
+.env
+.env.*
+
+# Banco de dados e backups
+/database/
+*.sql
+*.bak
+*.log
+
+# Arquivos de teste
+/teste_*.php
+
+# Arquivos locais
+.vscode/
+.DS_Store
+Thumbs.db

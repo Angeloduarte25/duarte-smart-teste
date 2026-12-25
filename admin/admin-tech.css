@@ -1,0 +1,1102 @@
+/* DUARTE SMART — Technology theme | carregar depois de admin.css */
+:root{--tech-bg:#080f20;--tech-panel:#121e35;--tech-text:#e5efff;--tech-muted:#a9bdd8;--tech-border:#304566;--tech-gradient:linear-gradient(120deg,#1554b9,#6435bd);}
+.dashboard-body,.login-body{color:var(--tech-text);background-color:var(--tech-bg);background-image:radial-gradient(ellipse at 90% 0%,#33205b88,transparent 55%),radial-gradient(ellipse at 10% 90%,#07598555,transparent 55%),linear-gradient(#4a81bf12 1px,transparent 1px),linear-gradient(90deg,#4a81bf12 1px,transparent 1px);background-size:auto,auto,32px 32px,32px 32px;color-scheme:dark;}
+.sidebar{background:linear-gradient(165deg,#182b4e,#0b1429 65%,#21183d);border-right:1px solid #354d77;box-shadow:5px 0 30px #0005;}
+.sidebar-brand{border-color:#405575;}.sidebar-brand p,.menu-title{color:var(--tech-muted);}
+.sidebar-logo,.login-logo{background:linear-gradient(135deg,#0079cc,#743cde);border-radius:18px;box-shadow:0 0 24px #3185ff66;}
+.sidebar-menu a,.sidebar-menu summary{color:#dceaff;background:linear-gradient(110deg,#203251,#19243c);border:1px solid #34486a;border-radius:10px;transition:background .25s,box-shadow .25s,transform .25s;}
+.sidebar-menu a:hover,.sidebar-menu a.active,.sidebar-menu summary:hover,.sidebar-menu details[open]>summary{background:var(--tech-gradient);color:white;box-shadow:0 0 18px #467dff55;transform:translateX(3px);}
+.menu-disabled{color:#9aacc7;opacity:.8;}.logout-button{background:linear-gradient(120deg,#421b39,#70213b);border-color:#b65075;}.logout-button:hover{background:#a51f47;box-shadow:0 0 20px #ff497955;}
+.dashboard-header h1,.table-header h2,.login-container h1{color:#83d9ff;}.dashboard-header p,.table-header p,.dashboard-footer,.admin-user span,.login-subtitulo,.login-seguranca,.login-container footer{color:var(--tech-muted);}
+.admin-user,.dashboard-table,.login-container{background:linear-gradient(145deg,#182741,#101a2e);border:1px solid var(--tech-border);box-shadow:0 10px 32px #0004;}.admin-user strong{color:#83d9ff;}
+.dashboard-welcome{background:radial-gradient(circle at 90% 15%,#8664ff55,transparent 45%),linear-gradient(115deg,#10366d,#46227c);border:1px solid #5579bd;box-shadow:0 0 30px #4263eb33;}.dashboard-welcome p{color:#dbeafe;}
+.stat-card{--accent:#38bdf8;--shade:#103653;--hover:#124e78;background:linear-gradient(135deg,var(--shade),#121c30);border:1px solid var(--tech-border);border-left:4px solid var(--accent);box-shadow:0 6px 20px #0004;transition:transform .25s,box-shadow .25s,background .25s,border-color .25s;}
+.stat-card.card-pendente{--accent:#fbbf24;--shade:#3b2b18;--hover:#62451b;}.stat-card.card-aprovado{--accent:#34d399;--shade:#10382f;--hover:#125b49;}.stat-card.card-valor{--accent:#c084fc;--shade:#35204f;--hover:#56347d;}
+.stat-card strong{color:var(--accent);}.stat-card span,.stat-card small{color:#d0def1;}.stat-card:hover,.stat-card:focus-within{transform:translateY(-5px);background:linear-gradient(135deg,var(--hover),#17233a);border-color:var(--accent);box-shadow:0 0 24px color-mix(in srgb,var(--accent) 40%,transparent);}
+.dashboard-table th{background:#223655;color:#c7dcff;}.dashboard-table td{border-color:#2b3c58;color:var(--tech-text);}.dashboard-table td:first-child{color:#7dd3fc;}.dashboard-table tbody tr{transition:background .2s;}.dashboard-table tbody tr:hover{background:#233b62;}.dashboard-table td a{color:#7dd3fc;}
+.dashboard-table input[name="busca"],.campo input{background:#0b162a;border-color:#405678;color:var(--tech-text);}.dashboard-table input[name="busca"]:focus,.campo input:focus{background:#111e35;border-color:#60a5fa;box-shadow:0 0 0 3px #60a5fa33;}.dashboard-table input::placeholder,.campo input::placeholder{color:#9bafca;}
+.btn-login,.btn-novo-cliente,.dashboard-table form button{background:var(--tech-gradient);color:#fff;border:1px solid #6487df;transition:transform .25s,box-shadow .25s,background .25s;}.btn-login:hover,.btn-novo-cliente:hover,.dashboard-table form button:hover{background:linear-gradient(120deg,#0868b7,#8241d5);color:white;transform:translateY(-2px);box-shadow:0 0 22px #4d8dff66;}.dashboard-table form a{background:#263752;color:#e2edff;border-color:#435777;}.dashboard-table form a:hover{background:#3a5078;color:white;}.clientes-header{margin-bottom:20px;}.login-container footer{border-color:var(--tech-border);}
+.status-pendente{background:#4c3515;color:#ffdc80;}.status-aprovado{background:#124435;color:#8bf5c4;}.status-cancelado,.status-recusado{background:#542239;color:#ffb2c3;}.status-concluido{background:#1c3b67;color:#b5d9ff;}
+/* Dropdown nativo: requer details/summary no HTML */
+.sidebar-menu details{min-width:0;}.sidebar-menu summary{display:flex;align-items:center;justify-content:space-between;padding:14px 15px;font-size:14px;cursor:pointer;list-style:none;}.sidebar-menu summary::-webkit-details-marker{display:none;}.sidebar-menu summary::after{content:'›';font-size:20px;line-height:1;transition:transform .25s;}.sidebar-menu details[open]>summary::after{transform:rotate(90deg);}.sidebar-menu .submenu{display:grid;gap:6px;padding:8px 0 4px 12px;}.sidebar-menu details[open] .submenu{animation:tech-open .25s ease-out;}.sidebar-menu .submenu a{font-size:13px;padding:10px 12px;}.sidebar-menu summary:focus-visible,.dashboard-body a:focus-visible,.dashboard-body button:focus-visible,.btn-login:focus-visible{outline:2px solid #7dd3fc;outline-offset:3px;}
+@keyframes tech-open{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){.sidebar-menu a:hover,.sidebar-menu summary:hover{transform:none;}.sidebar-menu details{grid-column:1/-1;}}
+@media(prefers-reduced-motion:reduce){.dashboard-body *,.login-body *{animation:none!important;transition:none!important;}.stat-card:hover,.sidebar-menu a:hover,.btn-login:hover,.btn-novo-cliente:hover{transform:none;}}
+
+/* ==========================================
+   DUARTE SMART - DROPDOWN TECNOLOGICO
+========================================== */
+
+.menu-dropdown {
+    width: 100%;
+}
+
+/* Botao principal */
+
+.sidebar-menu .dropdown-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px;
+    box-sizing: border-box;
+    border: 1px solid #304667;
+    border-radius: 10px;
+    background: linear-gradient(
+        135deg, #192b46, #20203d
+    );
+    color: #e2e8f0;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+/* Efeito neon ao passar o mouse */
+
+.sidebar-menu .dropdown-toggle:hover,
+.sidebar-menu .dropdown-toggle:focus-visible {
+    background: linear-gradient(
+        135deg, #2563eb, #7c3aed
+    );
+    border-color: #60a5fa;
+    color: #ffffff;
+    box-shadow:
+        0 0 15px rgba(59, 130, 246, 0.5),
+        0 0 25px rgba(124, 58, 237, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Botao quando estiver aberto */
+
+.menu-dropdown.open .dropdown-toggle {
+    background: linear-gradient(
+        135deg, #1d4ed8, #6d28d9
+    );
+    border-color: #60a5fa;
+    color: #ffffff;
+    box-shadow: 0 0 18px
+        rgba(59, 130, 246, 0.35);
+}
+
+/* Seta animada */
+
+.dropdown-arrow {
+    display: inline-block;
+    color: #7dd3fc;
+    font-size: 16px;
+    transition: transform 0.35s ease;
+}
+
+.menu-dropdown.open .dropdown-arrow {
+    transform: rotate(90deg);
+}
+
+/* Area dos submenus */
+
+.dropdown-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0 8px;
+    visibility: hidden;
+    transition: all 0.4s ease;
+}
+
+/* Animacao de abertura */
+
+.menu-dropdown.open .dropdown-content {
+    max-height: 250px;
+    opacity: 1;
+    visibility: visible;
+    padding: 12px 8px;
+}
+
+/* Botoes internos */
+
+.sidebar-menu .dropdown-content a {
+    display: flex;
+    align-items: center;
+    padding: 12px 14px;
+    border: 1px solid #263c59;
+    border-left: 3px solid #38bdf8;
+    border-radius: 8px;
+    background: linear-gradient(
+        135deg, #14243b, #1e1b35
+    );
+    color: #cbd5e1;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Efeito luminoso dos submenus */
+
+.sidebar-menu .dropdown-content a:hover,
+.sidebar-menu .dropdown-content a:focus-visible {
+    background: linear-gradient(
+        135deg, #164e63, #4c1d95
+    );
+    border-color: #38bdf8;
+    color: #ffffff;
+    box-shadow: 0 0 15px
+        rgba(56, 189, 248, 0.35);
+    transform: translateX(4px);
+}
+
+/* Respeitar preferencia por menos animacoes */
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-dropdown,
+    .menu-dropdown * {
+        transition: none !important;
+    }
+}
+
+/* ==========================================
+   DUARTE SMART - CORRECAO DOS CLIQUES
+========================================== */
+
+.menu-dropdown {
+    position: relative;
+    min-width: 0;
+}
+
+.menu-dropdown .dropdown-content {
+    position: relative;
+    pointer-events: none;
+}
+
+.menu-dropdown.open .dropdown-content {
+    pointer-events: auto;
+    z-index: 10;
+}
+
+.sidebar-menu .dropdown-content a {
+    position: relative;
+    z-index: 11;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+/* Evitar deformacao dos botoes do menu */
+
+.sidebar-menu {
+    align-items: start;
+}
+
+.sidebar-menu > a {
+    align-self: start;
+}
+
+.menu-dropdown {
+    align-self: start;
+}
+
+/* ==========================================
+   DUARTE SMART - ALINHAMENTO DO MENU
+========================================== */
+
+.sidebar-menu {
+    align-items: stretch;
+}
+
+.sidebar-menu > a,
+.sidebar-menu > .menu-dropdown,
+.sidebar-menu > .menu-disabled {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sidebar-menu > a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+}
+
+/* Barra de rolagem tecnologica */
+
+.sidebar {
+    scrollbar-width: thin;
+    scrollbar-color: #4f46e5 #101a2e;
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #101a2e;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg, #2563eb, #7c3aed
+    );
+    border-radius: 10px;
+}
+
+/* ==========================================
+   DUARTE SMART - QUADROS INTERATIVOS
+========================================== */
+
+.stat-card.card-link {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.stat-card.card-link:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.45);
+}
+
+.stat-card.card-link small {
+    transition: color 0.3s ease;
+}
+
+.stat-card.card-link:hover small {
+    color: #7dd3fc;
+}
+
+.stat-card.card-link:active {
+    transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stat-card.card-link:hover,
+    .stat-card.card-link:active {
+        transform: none;
+    }
+}
+
+/* Alinhamento dos quadros interativos */
+
+.stat-card.card-link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.stat-card.card-link span,
+.stat-card.card-link strong,
+.stat-card.card-link small {
+    display: block;
+}
+
+/* ==========================================
+   DUARTE SMART - CADASTRO DE CLIENTES
+========================================== */
+
+.cadastro-body {
+    min-height: 100vh;
+    color: #e5efff;
+    color-scheme: dark;
+}
+
+.cadastro-body .cadastro-topo {
+    background: linear-gradient(
+        120deg, #10366d, #6435bd
+    );
+    border: 1px solid #5579bd;
+    box-shadow: 0 0 30px #4263eb33;
+    color: #ffffff;
+}
+
+.cadastro-body .cadastro-topo h1 {
+    color: #ffffff;
+}
+
+.cadastro-body .cadastro-topo p {
+    color: #dbeafe;
+}
+
+/* Painel do formulário */
+
+.cadastro-body .cadastro-container > section:not(.cadastro-topo) {
+    background: linear-gradient(
+        145deg, #182741, #101a2e
+    );
+    border: 1px solid #304566;
+    box-shadow: 0 10px 32px #0004;
+}
+
+.cadastro-body h2 {
+    color: #83d9ff;
+}
+
+.cadastro-body p {
+    color: #a9bdd8;
+}
+
+.cadastro-body label {
+    color: #e5efff;
+}
+
+/* Campos de preenchimento */
+
+.cadastro-body input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]),
+.cadastro-body textarea,
+.cadastro-body select {
+    background: #0b162a;
+    border: 1px solid #405678;
+    color: #e5efff;
+    transition: all 0.3s ease;
+}
+
+.cadastro-body input:focus,
+.cadastro-body textarea:focus,
+.cadastro-body select:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 15px #38bdf844;
+}
+
+.cadastro-body input::placeholder,
+.cadastro-body textarea::placeholder {
+    color: #9bafca;
+}
+
+/* Botões tecnológicos */
+
+.cadastro-body .cadastro-acoes button,
+.cadastro-body .cadastro-acoes input[type="submit"] {
+    background: linear-gradient(
+        120deg, #2563eb, #7c3aed
+    );
+    color: #ffffff;
+    border: 1px solid #6487df;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cadastro-body .cadastro-acoes button:hover,
+.cadastro-body .cadastro-acoes input[type="submit"]:hover {
+    box-shadow: 0 0 20px #467dff66;
+    transform: translateY(-2px);
+}
+
+.cadastro-body .cadastro-acoes a {
+    background: #263752;
+    color: #e5efff;
+    border: 1px solid #405678;
+}
+
+.cadastro-body .cadastro-acoes a:hover {
+    background: #3a5078;
+    color: #ffffff;
+}
+
+/* Barra de rolagem */
+
+.cadastro-body {
+    scrollbar-width: thin;
+    scrollbar-color: #4f46e5 #101a2e;
+}
+
+
+/* ==========================================
+   DUARTE SMART - NOVO CLIENTE TECHNOLOGY
+========================================== */
+
+.cadastro-body {
+    min-height: 100vh;
+    color: #e5efff;
+    background-color: #080f20;
+}
+
+/* Cabecalho do cadastro */
+
+.cadastro-body .cadastro-topo {
+    background: linear-gradient(
+        120deg, #10366d, #6435bd
+    );
+    border: 1px solid #5579bd;
+    border-radius: 18px;
+    box-shadow: 0 0 30px #4263eb33;
+}
+
+.cadastro-body .cadastro-topo h1 {
+    color: #ffffff;
+}
+
+.cadastro-body .cadastro-topo p {
+    color: #dbeafe;
+}
+
+/* Quadro do formulario */
+
+.cadastro-body .cadastro-card {
+    background: linear-gradient(
+        145deg, #182741, #101a2e
+    );
+    border: 1px solid #304566;
+    border-radius: 18px;
+    box-shadow: 0 10px 32px #0005;
+    color: #e5efff;
+}
+
+.cadastro-body .cadastro-card h2 {
+    color: #83d9ff;
+}
+
+.cadastro-body .cadastro-card p {
+    color: #a9bdd8;
+}
+
+/* Textos dos campos */
+
+.cadastro-body label {
+    color: #e5efff;
+}
+
+/* Campos de preenchimento */
+
+.cadastro-body input,
+.cadastro-body textarea,
+.cadastro-body select {
+    background: #0b162a;
+    color: #e5efff;
+    border: 1px solid #405678;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.cadastro-body input::placeholder,
+.cadastro-body textarea::placeholder {
+    color: #9bafca;
+}
+
+/* Iluminacao dos campos */
+
+.cadastro-body input:focus,
+.cadastro-body textarea:focus,
+.cadastro-body select:focus {
+    outline: none;
+    background: #111e35;
+    border-color: #60a5fa;
+    box-shadow: 0 0 15px #3b82f655;
+}
+
+/* Botoes do cadastro */
+
+.cadastro-body .cadastro-acoes button,
+.cadastro-body .cadastro-acoes a,
+.cadastro-body input[type="submit"] {
+    background: linear-gradient(
+        135deg, #2563eb, #7c3aed
+    );
+    color: #ffffff;
+    border: 1px solid #6487df;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cadastro-body .cadastro-acoes button:hover,
+.cadastro-body .cadastro-acoes a:hover,
+.cadastro-body input[type="submit"]:hover {
+    background: linear-gradient(
+        135deg, #0868b7, #8241d5
+    );
+    box-shadow: 0 0 22px #4d8dff66;
+    transform: translateY(-2px);
+}
+
+/* Barra de rolagem */
+
+.cadastro-body {
+    scrollbar-width: thin;
+    scrollbar-color: #4f46e5 #101a2e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cadastro-body * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* ==========================================
+   AJUSTE DE LARGURA - NOVO CLIENTE
+========================================== */
+
+.cadastro-body .cadastro-container {
+    width: calc(100% - 40px);
+    max-width: 1000px;
+    margin: 40px auto;
+    box-sizing: border-box;
+}
+
+.cadastro-body .cadastro-topo,
+.cadastro-body .cadastro-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+
+    .cadastro-body .cadastro-container {
+        width: calc(100% - 24px);
+        margin: 20px auto;
+    }
+
+}
+
+
+/* ==========================================
+   DUARTE SMART TECHNOLOGY
+   TELA DE LOGIN
+========================================== */
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: #e2e8f0;
+
+    background:
+        linear-gradient(rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+        radial-gradient(circle at top right, #251641, transparent 50%),
+        radial-gradient(circle at bottom left, #082b40, transparent 50%),
+        #0b1120;
+
+    background-size:
+        32px 32px,
+        32px 32px,
+        100% 100%,
+        100% 100%,
+        100% 100%;
+}
+
+/* Quadro principal */
+
+.login-body .login-container {
+    width: 100%;
+    max-width: 460px;
+    padding: 40px;
+    background: linear-gradient(145deg, #17243a, #111a2d);
+    border: 1px solid #304766;
+    border-radius: 24px;
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.45),
+        0 0 35px rgba(59, 130, 246, 0.12);
+}
+
+/* Logotipo */
+
+.login-body .login-logo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0284c7, #7c3aed);
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 22px;
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.35);
+}
+
+/* Título */
+
+.login-body .login-container h1 {
+    color: #7dd3fc;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.login-body .login-subtitulo {
+    color: #a5b8d4;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Campos do formulário */
+
+.login-body .campo {
+    margin-bottom: 22px;
+}
+
+.login-body .campo label {
+    display: block;
+    color: #e2e8f0;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-body .campo input {
+    width: 100%;
+    padding: 15px;
+    background: #0d1628;
+    color: #ffffff;
+    border: 1px solid #354b6b;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.25s;
+}
+
+.login-body .campo input::placeholder {
+    color: #94a9c6;
+}
+
+.login-body .campo input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+/* Botão de acesso */
+
+.login-body .btn-login {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.login-body .btn-login:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.45);
+}
+
+.login-body .btn-login:active {
+    transform: scale(0.98);
+}
+
+/* Aviso de segurança */
+
+.login-body .login-seguranca {
+    color: #94a9c6;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Mensagem de erro */
+
+.login-body .mensagem-erro {
+    background: rgba(239, 68, 68, 0.12);
+    color: #fca5a5;
+    border: 1px solid #ef4444;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+
+.login-body .login-container footer {
+    color: #8499b8;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid #304766;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    .login-body {
+        padding: 15px;
+    }
+
+    .login-body .login-container {
+        padding: 28px;
+    }
+
+    .login-body .login-container h1 {
+        font-size: 28px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .login-body .btn-login,
+    .login-body .campo input {
+        transition: none;
+    }
+
+    .login-body .btn-login:hover,
+    .login-body .btn-login:active {
+        transform: none;
+    }
+
+}
+
+/* Ajuste final da tela de login */
+
+.login-body {
+    box-sizing: border-box;
+    min-height: 100dvh;
+    padding: 20px;
+}
+
+.login-body .login-container {
+    box-sizing: border-box;
+    max-width: 440px;
+    padding: 30px;
+}
+
+.login-body .login-logo {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 15px;
+}
+
+.login-body .login-subtitulo {
+    margin-bottom: 22px;
+}
+
+.login-body .campo {
+    margin-bottom: 16px;
+}
+
+.login-body .campo input {
+    padding: 12px;
+}
+
+.login-body .login-seguranca {
+    margin-top: 18px;
+}
+
+.login-body .login-container footer {
+    margin-top: 18px;
+    padding-top: 15px;
+}
+
+
+/* ==========================================
+   CENTRAL DE ORÇAMENTOS
+   DUARTE SMART TECHNOLOGY
+========================================== */
+
+.orcamento-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.orcamento-filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.orcamento-filtros input,
+.orcamento-filtros select,
+.orcamento-acoes select {
+    background: #0d1729;
+    color: #e2e8f0;
+    border: 1px solid #344968;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    color-scheme: dark;
+}
+
+.orcamento-filtros input::placeholder {
+    color: #94a3b8;
+}
+
+.orcamento-filtros input:focus,
+.orcamento-filtros select:focus,
+.orcamento-acoes select:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+}
+
+.btn-orcamento {
+    background: linear-gradient(
+        135deg, #2563eb, #7c3aed
+    );
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-orcamento:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.4);
+}
+
+.btn-limpar {
+    display: inline-block;
+    background: #1e293b;
+    color: #cbd5e1;
+    border: 1px solid #334155;
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-limpar:hover {
+    background: #334155;
+    color: #ffffff;
+}
+
+.orcamento-acoes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.orcamento-acoes select {
+    min-width: 130px;
+}
+
+.orcamento-acoes .btn-orcamento {
+    padding: 12px;
+}
+
+.orcamento-mensagem {
+    background: rgba(56, 189, 248, 0.10);
+    color: #7dd3fc;
+    border: 1px solid #38bdf8;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.status-badge.status-em_producao {
+    background: rgba(56, 189, 248, 0.15);
+    color: #7dd3fc;
+}
+
+.status-badge.status-concluido {
+    background: rgba(167, 139, 250, 0.15);
+    color: #c4b5fd;
+}
+
+.status-badge.status-cancelado {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+}
+
+@media (max-width: 768px) {
+
+    .orcamento-filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .orcamento-filtros input,
+    .orcamento-filtros select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .btn-limpar {
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   AJUSTES DA CENTRAL DE ORÇAMENTOS
+========================================== */
+
+.orcamento-acoes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin: 0;
+}
+
+.orcamento-acoes select {
+    width: 135px;
+    min-width: 135px;
+    margin: 0;
+    padding: 10px;
+}
+
+.orcamento-acoes .btn-orcamento {
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.dashboard-table td {
+    vertical-align: middle;
+}
+
+.dashboard-table td:has(.orcamento-acoes) {
+    min-width: 230px;
+}
+
+.dashboard-table:has(.orcamento-filtros) td:nth-child(5) {
+    white-space: nowrap;
+}
+
+.stat-card.card-link {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.stat-card.card-link:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   DUARTE SMART - CENTRAL DE SERVIÇOS
+========================================== */
+
+.servicos-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.servicos-filtros input,
+.servicos-filtros select {
+    background: #0e1728;
+    color: #e2e8f0;
+    border: 1px solid #304766;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 14px;
+    outline: none;
+    min-height: 46px;
+}
+
+.servicos-filtros input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.servicos-filtros input:focus,
+.servicos-filtros select:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+}
+
+.servicos-filtros input::placeholder {
+    color: #94b4d4;
+}
+
+.servico-botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    min-height: 44px;
+    background: linear-gradient(
+        135deg,
+        #2459d3,
+        #6535c7
+    );
+    color: #ffffff;
+    border: 1px solid #526acb;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.servico-botao:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(99, 102, 241, 0.4);
+}
+
+.servico-botao.secundario {
+    background: #25344c;
+    border-color: #405675;
+}
+
+.servico-botao.desativar {
+    background: rgba(245, 158, 11, 0.12);
+    border-color: #b7791f;
+    color: #fbbf24;
+}
+
+.servico-botao.ativar {
+    background: rgba(16, 185, 129, 0.12);
+    border-color: #10b981;
+    color: #34d399;
+}
+
+.servico-botao:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.servicos-acoes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.servicos-acoes form {
+    margin: 0;
+}
+
+.servico-mensagem {
+    padding: 16px;
+    margin: 20px 0;
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid #38bdf8;
+    color: #7dd3fc;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .servicos-filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .servicos-filtros input {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .servicos-acoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
